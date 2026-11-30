@@ -9,6 +9,7 @@ from pathlib import Path
 
 from lxml import html
 from playwright.sync_api import Error as BrowserError, sync_playwright
+from playwright.sync_api import TimeoutError as BrowserTimeout
 
 URL = "https://hpc.nankai.edu.cn/hpc/partition-detail"
 PROFILE = Path.home() / ".nankai-hpc-monitor"
