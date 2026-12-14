@@ -70,7 +70,7 @@ SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
     TEMP_CONFIG=$(mktemp "$CONFIG_DIR/config.download.XXXXXX")
     trap 'rm -f "$TEMP_CONFIG"' EXIT
 
-    curl -fL --connect-timeout 15 --max-time 120 \
+    curl -g -fL --connect-timeout 15 --max-time 120 \
         "$SUB_URL" -o "$TEMP_CONFIG"
 
     cp "$PROXY_DIR/Country.mmdb" "$CONFIG_DIR/Country.mmdb"
