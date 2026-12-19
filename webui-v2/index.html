@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research Desk · Codex</title>
+<link rel="stylesheet" href="/vendor/katex.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<aside id="sidebar">
+  <div class="brand"><span class="mark">R</span><div><strong>Research Desk</strong><small>Codex workspace</small></div></div>
+  <button id="new" class="primary wide">＋ New conversation</button>
+  <div class="side-label">WORKSPACES <span><button id="removeProject" title="Remove selected workspace bookmark">−</button><button id="addProject" title="Add a server directory">＋</button></span></div>
+  <select id="projectFilter" aria-label="Filter conversations by working directory"></select>
+  <div class="side-label">CONVERSATIONS <button id="refresh" title="Refresh conversations">↻</button></div>
+  <input id="search" placeholder="Search conversations" aria-label="Search conversations">
+  <div class="tabs"><button id="activeTab" class="selected">Active</button><button id="archiveTab">Archived</button></div>
+  <nav id="sessions" aria-label="Conversation list"></nav>
+  <div class="side-bottom"><span id="connection">Connecting…</span><small id="root"></small></div>
+</aside>
+<main>
+  <header>
+    <div class="title-row"><button id="menu" aria-label="Toggle history">☰</button><div><h1 id="title">New conversation</h1><small id="subtitle">Select a working directory to begin.</small></div><div class="actions"><button id="rename" disabled>Rename</button><button id="archive" disabled>Archive</button><button id="delete" disabled>Delete</button><button id="export">Export .md</button></div></div>
+    <div class="settings">
+      <label>Working directory <select id="cwd" aria-label="Working directory"></select></label>
+      <label>Model <select id="model"></select></label>
+      <label>Reasoning <select id="effort"></select></label>
+      <label>Access <select id="mode"><option value="read-only">Read only</option><option value="workspace-write">Workspace write</option></select></label>
+    </div>
+  </header>
+  <section id="scroll" aria-live="polite"><div id="chat"></div></section>
+  <section class="bottom">
+    <div id="notice" role="status"></div>
+    <div id="attachments"></div>
+    <div class="composer">
+      <textarea id="prompt" rows="3" placeholder="Ask about a paper, explore an idea, or work on your code…" aria-label="Message"></textarea>
+      <div class="compose-actions"><label class="attach-button" for="files">＋ Attach PDF / image</label><input id="files" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple hidden><span id="attachStatus"></span><span class="spacer"></span><button id="stop" hidden>Stop</button><button id="send" class="primary" disabled>Send ↑</button></div>
+    </div>
+    <small class="hint">Ctrl + Enter to send · Approvals appear in the conversation when Codex requests them.</small>
+  </section>
+</main>
+<script src="/vendor/md.js"></script><script src="/vendor/katex.js"></script><script src="/ui.js"></script>
+</body>
+</html>
