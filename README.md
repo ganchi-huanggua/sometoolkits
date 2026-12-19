@@ -8,3 +8,6 @@ ctrl+shift+p: Preferences: Open Remote Settings (JSON)
     "http.proxySupport": "override",
     "http.useLocalProxyConfiguration": false
 }
+
+codex cli version: codex-x86_64-unknown-linux-musl.tar.gz
+ctrl+shift+p: Ports: Focus on Ports View
