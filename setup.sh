@@ -281,6 +281,4 @@ Detach with Ctrl+b, then d. Enable proxy variables with proxy_on.
 Add the printed GitHub public key to your GitHub account, then test:
     ssh -T git@github.com
 
-Start codex server:
-    python3 /liuhezhao/codex/webui/server.py
 EOF
